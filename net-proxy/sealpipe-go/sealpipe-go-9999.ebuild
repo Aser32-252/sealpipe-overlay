@@ -16,6 +16,7 @@ BDEPEND+=" >=dev-lang/go-1.22"
 src_compile() {
     export CGO_ENABLED=0
     export GOTOOLCHAIN=local
+    export GOPROXY=off
 
     go build \
         -trimpath \
