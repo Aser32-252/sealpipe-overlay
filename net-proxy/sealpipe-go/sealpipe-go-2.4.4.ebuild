@@ -1,6 +1,6 @@
 EAPI=8
 
-inherit git-r3
+inherit git-r3 systemd
 
 DESCRIPTION="Go implementation of the SealPipe multi-hop proxy and L3 TUN gateway"
 HOMEPAGE="https://github.com/Aser32-252/sealpipe-go"
@@ -18,6 +18,7 @@ src_compile() {
     export CGO_ENABLED=0
     export GOTOOLCHAIN=local
     export GOPROXY=off
+    export GOFLAGS="-v"
 
     go build \
         -trimpath \
@@ -39,9 +40,14 @@ src_install() {
     dobin sealpipe-proxy
     dodoc README.md
 
+    keepdir /etc/sealpipe
+    insinto /etc/sealpipe
+    newins examples/proxy.jsonc proxy.jsonc.example
+    newins examples/exit.jsonc exit.jsonc.example
+    newins examples/client.jsonc client.jsonc.example
+
+    systemd_dounit systemd/sealpipe-proxy@.service
+
     insinto "/usr/share/doc/${PF}/examples"
     doins examples/*.jsonc
-
-    insinto "/usr/share/licenses/${PN}"
-    doins LICENSE
 }

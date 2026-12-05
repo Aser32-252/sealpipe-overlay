@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+	<maintainer type="person">
+		<email>56496631+Aser32-252@users.noreply.github.com</email>
+		<name>Aser32-252</name>
+	</maintainer>
+	<upstream>
+		<remote-id type="github">Aser32-252/sealpipe-go</remote-id>
+	</upstream>
+</pkgmetadata>
