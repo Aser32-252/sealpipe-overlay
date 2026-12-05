@@ -41,9 +41,11 @@ src_install() {
 
     keepdir /etc/sealpipe
     insinto /etc/sealpipe
-    newins examples/proxy.jsonc proxy.jsonc.example
+    newins examples/relay.jsonc relay.jsonc.example
+    newins examples/exit.jsonc exit.jsonc.example
+    newins examples/client.jsonc client.jsonc.example
 
-    systemd_dounit "${FILESDIR}/sealpipe-proxy@.service"
+    systemd_dounit systemd/sealpipe@.service
 
     insinto "/usr/share/doc/${PF}/examples"
     doins examples/*.jsonc

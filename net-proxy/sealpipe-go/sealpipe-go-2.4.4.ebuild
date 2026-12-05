@@ -6,7 +6,7 @@ DESCRIPTION="Go implementation of the SealPipe multi-hop proxy and L3 TUN gatewa
 HOMEPAGE="https://github.com/Aser32-252/sealpipe-go"
 
 EGIT_REPO_URI="https://github.com/Aser32-252/sealpipe-go.git"
-EGIT_COMMIT="47333b73418d7d79badfa641a541d92948ab96e7"
+EGIT_COMMIT="6315c87c7377680cc25aad2cf49b3050fd4e729b"
 
 LICENSE="AGPL-3"
 SLOT="0"
@@ -42,11 +42,11 @@ src_install() {
 
     keepdir /etc/sealpipe
     insinto /etc/sealpipe
-    newins examples/proxy.jsonc proxy.jsonc.example
+    newins examples/relay.jsonc relay.jsonc.example
     newins examples/exit.jsonc exit.jsonc.example
     newins examples/client.jsonc client.jsonc.example
 
-    systemd_dounit systemd/sealpipe-proxy@.service
+    systemd_dounit systemd/sealpipe@.service
 
     insinto "/usr/share/doc/${PF}/examples"
     doins examples/*.jsonc
