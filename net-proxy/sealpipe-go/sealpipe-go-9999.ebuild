@@ -9,7 +9,7 @@ EGIT_BRANCH="main"
 
 LICENSE="AGPL-3"
 SLOT="0"
-KEYWORDS="~amd64 ~arm64"
+KEYWORDS=""
 
 BDEPEND+=" >=dev-lang/go-1.22"
 
