@@ -6,7 +6,7 @@ DESCRIPTION="Go implementation of the SealPipe multi-hop proxy and L3 TUN gatewa
 HOMEPAGE="https://github.com/Aser32-252/sealpipe-go"
 
 EGIT_REPO_URI="https://github.com/Aser32-252/sealpipe-go.git"
-EGIT_COMMIT="15c00e0a506bcb4370a517fd276667ea6c164d0e"
+EGIT_COMMIT="8ab1ad31d9eadbbe7a036a320bb18a0957a77520"
 
 LICENSE="AGPL-3"
 SLOT="0"
